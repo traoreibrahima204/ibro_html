@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion</title>
+    <link rel="stylesheet" href="coursibro.html">
+    <style>
+        section{
+            width: 38%;
+            border: 1px solid;
+            border-radius: 5px;
+            margin-left: 30%;
+            margin-top: 70px;
+        }
+        h4{
+            text-align: center;
+            background-color: rgb(219, 231, 242);
+            padding: 12px;
+        }
+        #info{
+            background-color: skyblue;
+            margin: 10px;
+            color: rgb(9, 138, 184);
+            padding: 12px;
+        }
+        input{
+            padding: 8px;
+            border-radius: 5px;
+            width: 60%;
+            margin:2%;
+            margin-left: 13%;
+        }
+        button{
+        padding: 8px;
+        color: rgb(255, 255, 255);
+        border-radius: 5px;
+        margin: 10px;
+        }
+        .divbtn button{
+            background-color: rgb(31, 175, 228);
+            border-color: rgb(31, 175, 228);
+             margin-left: 58%;
+        }
+       .orange{
+        background-color: orange;
+        border-color: orange;
+        border: 1px solid;
+       }
+       .blue{
+        background-color: blue;
+        border-color: blue;
+         border: 1px solid;
+         width: 35%;
+       }
+       .green{
+        background-color: green;
+        border-color: green;
+         border: 1px solid;
+       }
+      a {
+        text-decoration: none;
+        padding: 8px;
+        color: white;
+        border-radius: 5px;
+       }
+      
+    </style>
+</head>
+
+<body>
+    <section>
+        <h4>Espace Etudiants</h4>
+        <div id="info">Veuillez renseigner le nom de l'utilisateur et le mot de passe</div>
+        <form>
+            <div>
+                <input type="text" placeholder="Nom d'utilisateur"
+            </div>
+            <div>
+                <input type="password" placeholder="Mot de passe">
+            </div>
+            <div class="divbtn">
+                <button>Se connecter</button>
+            </div>
+            <div>
+                <button class="btn orange">Mot de passe oublier?</button>
+                <button class="btn blue">Verifiez autorisation?</button>
+                <a href="coursibro.html" class="btn green">Créer un compte</a>
+            </div>
+        </form>
+
+    </section>
+</body>
+
+</html>
